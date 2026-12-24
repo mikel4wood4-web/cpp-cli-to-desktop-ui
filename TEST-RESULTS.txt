@@ -1,0 +1,28 @@
+test_arabic_utf8_parity (__main__.FixtureTests.test_arabic_utf8_parity) ... ok
+test_ascii_parity (__main__.FixtureTests.test_ascii_parity) ... ok
+test_empty (__main__.FixtureTests.test_empty) ... ok
+test_missing_executable (__main__.FixtureTests.test_missing_executable) ... ok
+test_nul (__main__.FixtureTests.test_nul) ... ok
+test_real_widget_path (__main__.FixtureTests.test_real_widget_path) ... skipped 'No graphical display; GUI verification not performed'
+test_repeat (__main__.FixtureTests.test_repeat) ... ok
+test_shell_literal (__main__.FixtureTests.test_shell_literal) ... ok
+test_size (__main__.FixtureTests.test_size) ... ok
+test_timeout (__main__.FixtureTests.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.553s
+
+OK (skipped=1)
+
+GUI display unavailable, 9 passed / 1 skipped; no native GUI rendering claim.
+SHA256 checked files:
+37b686c8102a6424822d17c3efa810e2b622d3bc84b007410ae1977f659b8ee5  LICENSE
+b35dbb1ab6f915edd663627a880dbc79026c7a6ce1fed88e3ff7d2f18f2cd25b  README.ar.md
+6f8ce481003c866404fd7b6a6167a11815d375b2e2ec72651e72e3260d9e89c9  README.md
+0484d6ba4f3fb472365419bf7af8b84db61ec2f82bc8bc77066ff4598e1073ba  SKILL.md
+e800474a4cd45514cd2d9bd0e0437a64fe556a294233a78043374c5ddba7b11e  fixtures/desktop.py
+27556cf46fd326042db79853b6cda3a8fbceac8665b9f65eac35f56e4101e0fe  fixtures/runner.py
+9deec5fce1ba7210cf69a1a6e50582b90a8dea157d01d958145e9ca857b53647  fixtures/text_tool.cpp
+b290af94c203eaa392061e505393881dae4738eaf83c14381899cce26b14c7b7  references/optional-design-catalog.md
+d6062f11964ec35546db5a0a11b63b351aac597b10909252065fddd13b3b6441  references/toolkit-decision.md
+d1a70121b3ac4beb47dc1e2eda18087b54f73261b616cd272dd255cf7fe6e1a0  tests/test_fixture.py
